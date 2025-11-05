@@ -313,7 +313,7 @@ impl Rain {
     /// speed of each drop. This can also give an impression of parallax (depth).
     ///
     /// For example, a value of `0.1` will cause each drop's speed to be uniformly
-    /// distrbuted within ±10% of the target speed:
+    /// distributed within ±10% of the target speed:
     ///
     /// ```
     /// use std::time::Duration;
@@ -424,7 +424,7 @@ impl Rain {
     /// Set the interval between random character changes.
     ///
     /// A more subtle effect is that glyphs already rendered in a drop occasionally
-    /// switch characters before dissapearing. The time interval between each character
+    /// switch characters before disappearing. The time interval between each character
     /// switch is per-glyph, and can be adjusted:
     ///
     /// ```
